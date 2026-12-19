@@ -1,0 +1,29 @@
+{
+  "name": "iquiti-s08-gestor-proyectos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Gestor autenticado de proyectos y tareas con PostgreSQL y autorización en servidor (Semana 8, Academia Iquiti)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "migrate": "node db/migrate.mjs"
+  },
+  "dependencies": {
+    "next": "^16.5.3",
+    "pg": "^8.16.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.3.14",
+    "@types/node": "^22.15.0",
+    "@types/pg": "^8.15.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4"
+  }
+}
