@@ -1,0 +1,14 @@
+import { NextResponse } from "next/server";
+import { adjuntarCookieSesion, leerJson, obtenerServicio, responderError } from "@/lib/sesion-http";
+
+export async function POST(req: Request) {
+  try {
+    const cuerpo = await leerJson(req);
+    const { usuario, token } = await obtenerServicio().registrar(cuerpo);
+    const res = NextResponse.json({ usuario }, { status: 201 });
+    adjuntarCookieSesion(res, token);
+    return res;
+  } catch (err) {
+    return responderError(err);
+  }
+}
